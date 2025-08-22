@@ -1,0 +1,54 @@
+/* ---------- GLOBAL STYLE ---------- */
+
+:root {
+  /* COLORS */
+  --btn-color: #000;
+  --btn-text-color: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 62.5%;
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* ---------- ITEM CARD ---------- */
+.card-collecter {
+  display: grid;
+}
+
+.item-card {
+  padding: 10px;
+  max-width: 300px;
+  height: 300px;
+  border: 1px solid;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.item-details {
+  font-size: 1.2rem;
+}
+
+.item-name {
+  margin-bottom: 10px;
+}
+
+/* ---------- COMPONENTS ---------- */
+.btn {
+  background-color: var(--btn-color);
+  color: var(--btn-text-color);
+  border: 1px solid var(--btn-color);
+  border-radius: 5px;
+  width: 75px;
+  font-size: 1rem;
+  padding: 8px;
+}

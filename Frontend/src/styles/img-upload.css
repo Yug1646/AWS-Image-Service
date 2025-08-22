@@ -1,0 +1,52 @@
+/* ---------- GLOBAL STYLE ---------- */
+:root {
+  /* COLORS */
+  --btn-color: #000;
+  --btn-text-color: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 62.5%;
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* ---------- IMAGE UPLOADER ---------- */
+.img-uploader {
+  border: 5px solid var(--btn-color);
+  border-radius: 10px;
+  height: 300px;
+  width: 500px;
+  margin-top: 5rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  gap: 50px;
+}
+
+.item-name {
+  font-size: 1.2rem;
+  padding: 5px;
+}
+
+.item-img {
+  font-size: 1.2rem;
+  padding: 5px;
+}
+
+.btn {
+  background-color: var(--btn-color);
+  color: var(--btn-text-color);
+  border: 5px solid var(--btn-color);
+  border-radius: 5px;
+  font-size: 1.2rem;
+  padding: 5px;
+}
