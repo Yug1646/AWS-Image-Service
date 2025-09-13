@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `category_name_unique` ON `category` (`name`);
